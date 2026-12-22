@@ -1,0 +1,6 @@
+# Σερβίρει μόνο τον φάκελο public/ — όλα τα άλλα (.env, .git, vendor, app, artisan) δεν είναι προσβάσιμα από το web
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^public/ - [L]
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
